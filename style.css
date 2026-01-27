@@ -1,6 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap');
 
-/* Schriftart */
+/* Font */
 body {
   margin: 0;
   min-height: 100vh;
@@ -12,12 +12,12 @@ body {
   align-items: center;
 }
 
-/* Tabelle */
+/* Table */
 table {
   border-collapse: collapse;
 }
 
-/* Zellen */
+/* Cells */
 td {
   width: 100px;
   height: 100px;
@@ -34,14 +34,14 @@ td:hover {
   cursor: pointer;
 }
 
-/* ===== NUR INNERE LINIEN ===== */
+/* ===== INNER LINES ONLY ===== */
 
-/* vertikale Linien (nicht ganz links) */
+/* vertical lines (not the far left) */
 td:not(:nth-child(1)) {
   border-left: 5px solid white;
 }
 
-/* horizontale Linien (nicht oberste Zeile) */
+/* horizontal lines (not the top row) */
 tr:not(:first-child) td {
   border-top: 5px solid white;
 }
@@ -50,7 +50,7 @@ tr:not(:first-child) td {
   position: relative;
 }
 
-/* Gewinner-Felder kurz hervorheben */
+/* Briefly highlight winning cells */
 td.win-cell {
   background-color: #4d4d4d;
   outline: 3px solid white;
@@ -61,7 +61,7 @@ td.win-cell {
   position: absolute;
   left: 0;
   top: 0;
-  pointer-events: none; /* Linie blockiert keine Klicks */
+  pointer-events: none; /* line does not block clicks */
 }
 
 #winnerOverlay {
@@ -133,7 +133,7 @@ td.win-cell {
   align-items: center;
 }
 
-/* separater Bereich für Steuerung */
+/* separate area for controls */
 .controls {
   margin-top: 28px;
   display: flex;
